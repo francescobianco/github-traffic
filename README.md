@@ -1,215 +1,215 @@
 # francescobianco (traffic)
 [![Traffic Update](https://github.com/francescobianco/github-traffic/actions/workflows/update.yml/badge.svg)](https://github.com/francescobianco/github-traffic/actions/workflows/update.yml)
-![Last Update](https://img.shields.io/badge/Last%20Update-2026--11--22%2016%3A06%3A19%20UTC-blue)  
+![Last Update](https://img.shields.io/badge/Last%20Update-2026--11--29%2016%3A50%3A58%20UTC-blue)  
 This file collects all information about the traffic to our repositories.
 
 | Rank | Repository | Uniques | Views | Sources | Stars | Trend |
 |:----:|------------|:-----:|:-------:|:-------:|:-----:|:-----:|
-| 1 | [francescobianco/pragma-chess](https://github.com/francescobianco/pragma-chess)  | 33 | 46 | 8 | 9 | 🟩 |
-| 2 | [francescobianco/aiquota](https://github.com/francescobianco/aiquota)  | 26 | 26 | 2 | 3 | 🟥 |
-| 3 | [francescobianco/rap](https://github.com/francescobianco/rap)  | 4 | 4 | 2 | 4 | 🟩 |
-| 4 | [francescobianco/matrix-theme](https://github.com/francescobianco/matrix-theme)  | 3 | 3 | 2 | 4 | 🟩 |
-| 5 | [francescobianco/lettera-sulla-deontologia-informatica](https://github.com/francescobianco/lettera-sulla-deontologia-informatica)  | 2 | 4 | 2 | 1 | 🟩 |
-| 6 | [francescobianco/id115u](https://github.com/francescobianco/id115u)  | 2 | 4 | 1 | 1 | 🟩 |
-| 7 | [francescobianco/git-popper](https://github.com/francescobianco/git-popper)  | 2 | 2 | 2 | 1 | 🟩 |
-| 8 | [francescobianco/xiaomi-ac1200](https://github.com/francescobianco/xiaomi-ac1200)  | 2 | 2 | 1 | 0 | 🟩 |
-| 9 | [francescobianco/speaker](https://github.com/francescobianco/speaker)  | 1 | 4 | 1 | 0 | 🟩 |
-| 10 | [francescobianco/id115plus](https://github.com/francescobianco/id115plus)  | 1 | 3 | 1 | 0 | 🟩 |
-| 11 | [francescobianco/piper](https://github.com/francescobianco/piper)  | 1 | 2 | 1 | 1 | 🟥 |
-| 12 | [francescobianco/catalogo-libri-scacchi](https://github.com/francescobianco/catalogo-libri-scacchi)  | 1 | 2 | 1 | 0 | 🟩 |
-| 13 | [francescobianco/deertime](https://github.com/francescobianco/deertime)  | 1 | 2 | 1 | 0 | 🟩 |
-| 14 | [francescobianco/pragma-chess-data](https://github.com/francescobianco/pragma-chess-data)  | 1 | 1 | 1 | 2 | 🟩 |
-| 15 | [francescobianco/lanman](https://github.com/francescobianco/lanman)  | 1 | 1 | 1 | 1 | 🟥 |
-| 16 | [francescobianco/mmap](https://github.com/francescobianco/mmap)  | 1 | 1 | 1 | 1 | 🟩 |
-| 17 | [francescobianco/calculator-computer](https://github.com/francescobianco/calculator-computer)  | 1 | 1 | 1 | 0 | 🟩 |
-| 18 | [francescobianco/morseos](https://github.com/francescobianco/morseos)  | 1 | 1 | 1 | 0 | 🟩 |
-| 19 | [francescobianco/shell-output-guidelines](https://github.com/francescobianco/shell-output-guidelines)  | 0 | 0 | 0 | 10 |  |
-| 20 | [francescobianco/github-traffic](https://github.com/francescobianco/github-traffic)  | 0 | 0 | 0 | 4 |  |
-| 21 | [francescobianco/hookpool](https://github.com/francescobianco/hookpool)  | 0 | 0 | 0 | 4 |  |
-| 22 | [francescobianco/vintage](https://github.com/francescobianco/vintage)  | 0 | 0 | 0 | 4 |  |
-| 23 | [francescobianco/blackbox](https://github.com/francescobianco/blackbox)  | 0 | 0 | 0 | 3 |  |
-| 24 | [francescobianco/elementi-di-strategia-negli-scacchi-moderni](https://github.com/francescobianco/elementi-di-strategia-negli-scacchi-moderni)  | 0 | 0 | 0 | 3 |  |
-| 25 | [francescobianco/jekyll-html-pages](https://github.com/francescobianco/jekyll-html-pages)  | 0 | 0 | 0 | 3 |  |
-| 26 | [francescobianco/linkedin.sh](https://github.com/francescobianco/linkedin.sh)  | 0 | 0 | 0 | 3 |  |
-| 27 | [francescobianco/rtail](https://github.com/francescobianco/rtail) [⚠️](https://github.com/francescobianco/rtail "Problem with default branch") | 0 | 0 | 0 | 3 |  |
-| 28 | [francescobianco/seagrass-lang](https://github.com/francescobianco/seagrass-lang)  | 0 | 0 | 0 | 3 |  |
-| 29 | [francescobianco/agentgrid](https://github.com/francescobianco/agentgrid)  | 0 | 0 | 0 | 2 |  |
-| 30 | [francescobianco/assets](https://github.com/francescobianco/assets)  | 0 | 0 | 0 | 2 |  |
-| 31 | [francescobianco/cheshire-cat](https://github.com/francescobianco/cheshire-cat)  | 0 | 0 | 0 | 2 |  |
-| 32 | [francescobianco/chess-stamp-history](https://github.com/francescobianco/chess-stamp-history)  | 0 | 0 | 0 | 2 |  |
-| 33 | [francescobianco/francesco-bianco-speaker.yafb.net](https://github.com/francescobianco/francesco-bianco-speaker.yafb.net) [⚠️](https://github.com/francescobianco/francesco-bianco-speaker.yafb.net "Problem with default branch") | 0 | 0 | 0 | 2 |  |
-| 34 | [francescobianco/github.yafb.net](https://github.com/francescobianco/github.yafb.net)  | 0 | 0 | 0 | 2 |  |
-| 35 | [francescobianco/hardcode.blog](https://github.com/francescobianco/hardcode.blog)  | 0 | 0 | 0 | 2 |  |
-| 36 | [francescobianco/json-grid-syntax](https://github.com/francescobianco/json-grid-syntax)  | 0 | 0 | 0 | 2 |  |
-| 37 | [francescobianco/lastchanges](https://github.com/francescobianco/lastchanges)  | 0 | 0 | 0 | 2 |  |
-| 38 | [francescobianco/openelo](https://github.com/francescobianco/openelo)  | 0 | 0 | 0 | 2 |  |
-| 39 | [francescobianco/profile-check](https://github.com/francescobianco/profile-check)  | 0 | 0 | 0 | 2 |  |
-| 40 | [francescobianco/qbasic](https://github.com/francescobianco/qbasic) [⚠️](https://github.com/francescobianco/qbasic "Problem with default branch") | 0 | 0 | 0 | 2 |  |
-| 41 | [francescobianco/techfeed](https://github.com/francescobianco/techfeed)  | 0 | 0 | 0 | 2 |  |
-| 42 | [francescobianco/Slim-Symfony-Dic](https://github.com/francescobianco/Slim-Symfony-Dic) [⚠️](https://github.com/francescobianco/Slim-Symfony-Dic "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 43 | [francescobianco/TB-7504X](https://github.com/francescobianco/TB-7504X)  | 0 | 0 | 0 | 1 |  |
-| 44 | [francescobianco/acurl](https://github.com/francescobianco/acurl)  | 0 | 0 | 0 | 1 |  |
-| 45 | [francescobianco/aeterna](https://github.com/francescobianco/aeterna)  | 0 | 0 | 0 | 1 |  |
-| 46 | [francescobianco/age-of-developers](https://github.com/francescobianco/age-of-developers)  | 0 | 0 | 0 | 1 |  |
-| 47 | [francescobianco/agentcontainer](https://github.com/francescobianco/agentcontainer)  | 0 | 0 | 0 | 1 |  |
-| 48 | [francescobianco/alphabetor](https://github.com/francescobianco/alphabetor)  | 0 | 0 | 0 | 1 |  |
-| 49 | [francescobianco/arxiv](https://github.com/francescobianco/arxiv)  | 0 | 0 | 0 | 1 |  |
-| 50 | [francescobianco/awesome-agent-skills](https://github.com/francescobianco/awesome-agent-skills)  | 0 | 0 | 0 | 1 |  |
-| 51 | [francescobianco/awesome-api](https://github.com/francescobianco/awesome-api) [⚠️](https://github.com/francescobianco/awesome-api "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 52 | [francescobianco/awesome-bash](https://github.com/francescobianco/awesome-bash) [⚠️](https://github.com/francescobianco/awesome-bash "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 53 | [francescobianco/awesome-documentation-tools](https://github.com/francescobianco/awesome-documentation-tools) [⚠️](https://github.com/francescobianco/awesome-documentation-tools "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 54 | [francescobianco/awesome-hacktoberfest-2026](https://github.com/francescobianco/awesome-hacktoberfest-2026) [⚠️](https://github.com/francescobianco/awesome-hacktoberfest-2026 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 55 | [francescobianco/awesome-italia-opensource](https://github.com/francescobianco/awesome-italia-opensource)  | 0 | 0 | 0 | 1 |  |
-| 56 | [francescobianco/awesome-nocode-lowcode-1](https://github.com/francescobianco/awesome-nocode-lowcode-1)  | 0 | 0 | 0 | 1 |  |
-| 57 | [francescobianco/awesome-openapi3](https://github.com/francescobianco/awesome-openapi3) [⚠️](https://github.com/francescobianco/awesome-openapi3 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 58 | [francescobianco/awesome-php](https://github.com/francescobianco/awesome-php) [⚠️](https://github.com/francescobianco/awesome-php "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 59 | [francescobianco/awesome-rest](https://github.com/francescobianco/awesome-rest) [⚠️](https://github.com/francescobianco/awesome-rest "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 60 | [francescobianco/awesome-shell](https://github.com/francescobianco/awesome-shell) [⚠️](https://github.com/francescobianco/awesome-shell "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 61 | [francescobianco/awesome-shell-1](https://github.com/francescobianco/awesome-shell-1) [⚠️](https://github.com/francescobianco/awesome-shell-1 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 62 | [francescobianco/awesome-swagger](https://github.com/francescobianco/awesome-swagger) [⚠️](https://github.com/francescobianco/awesome-swagger "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 63 | [francescobianco/awesome-swagger-1](https://github.com/francescobianco/awesome-swagger-1) [⚠️](https://github.com/francescobianco/awesome-swagger-1 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 64 | [francescobianco/awesome-term-analysis](https://github.com/francescobianco/awesome-term-analysis)  | 0 | 0 | 0 | 1 |  |
-| 65 | [francescobianco/awesome-vtiger](https://github.com/francescobianco/awesome-vtiger)  | 0 | 0 | 0 | 1 |  |
-| 66 | [francescobianco/awesome-yaml](https://github.com/francescobianco/awesome-yaml) [⚠️](https://github.com/francescobianco/awesome-yaml "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 67 | [francescobianco/awesome-yaml-1](https://github.com/francescobianco/awesome-yaml-1) [⚠️](https://github.com/francescobianco/awesome-yaml-1 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 68 | [francescobianco/aws-sdk-php-laravel](https://github.com/francescobianco/aws-sdk-php-laravel) [⚠️](https://github.com/francescobianco/aws-sdk-php-laravel "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 69 | [francescobianco/beautiful-jekyll](https://github.com/francescobianco/beautiful-jekyll) [⚠️](https://github.com/francescobianco/beautiful-jekyll "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 70 | [francescobianco/billy-ray](https://github.com/francescobianco/billy-ray)  | 0 | 0 | 0 | 1 |  |
-| 71 | [francescobianco/bio](https://github.com/francescobianco/bio)  | 0 | 0 | 0 | 1 |  |
-| 72 | [francescobianco/bitnet](https://github.com/francescobianco/bitnet)  | 0 | 0 | 0 | 1 |  |
-| 73 | [francescobianco/blue-oyster-cult](https://github.com/francescobianco/blue-oyster-cult)  | 0 | 0 | 0 | 1 |  |
-| 74 | [francescobianco/books.codementor.it](https://github.com/francescobianco/books.codementor.it)  | 0 | 0 | 0 | 1 |  |
-| 75 | [francescobianco/books.yafb.net](https://github.com/francescobianco/books.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 76 | [francescobianco/brailletouch](https://github.com/francescobianco/brailletouch)  | 0 | 0 | 0 | 1 |  |
-| 77 | [francescobianco/btproxy](https://github.com/francescobianco/btproxy)  | 0 | 0 | 0 | 1 |  |
-| 78 | [francescobianco/btproxy.old](https://github.com/francescobianco/btproxy.old)  | 0 | 0 | 0 | 1 |  |
-| 79 | [francescobianco/bulk](https://github.com/francescobianco/bulk)  | 0 | 0 | 0 | 1 |  |
-| 80 | [francescobianco/cargo](https://github.com/francescobianco/cargo) [⚠️](https://github.com/francescobianco/cargo "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 81 | [francescobianco/chargelog](https://github.com/francescobianco/chargelog)  | 0 | 0 | 0 | 1 |  |
-| 82 | [francescobianco/clenv](https://github.com/francescobianco/clenv)  | 0 | 0 | 0 | 1 |  |
-| 83 | [francescobianco/codex-usage](https://github.com/francescobianco/codex-usage)  | 0 | 0 | 0 | 1 |  |
-| 84 | [francescobianco/convcommit](https://github.com/francescobianco/convcommit)  | 0 | 0 | 0 | 1 |  |
-| 85 | [francescobianco/curriculum-vitae-scacchistico](https://github.com/francescobianco/curriculum-vitae-scacchistico)  | 0 | 0 | 0 | 1 |  |
-| 86 | [francescobianco/data.yafb.net](https://github.com/francescobianco/data.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 87 | [francescobianco/dati.lab.tp.it](https://github.com/francescobianco/dati.lab.tp.it)  | 0 | 0 | 0 | 1 |  |
-| 88 | [francescobianco/define](https://github.com/francescobianco/define)  | 0 | 0 | 0 | 1 |  |
-| 89 | [francescobianco/design-problems](https://github.com/francescobianco/design-problems)  | 0 | 0 | 0 | 1 |  |
-| 90 | [francescobianco/developerexperience](https://github.com/francescobianco/developerexperience)  | 0 | 0 | 0 | 1 |  |
-| 91 | [francescobianco/devices](https://github.com/francescobianco/devices)  | 0 | 0 | 0 | 1 |  |
-| 92 | [francescobianco/devops-score](https://github.com/francescobianco/devops-score)  | 0 | 0 | 0 | 1 |  |
-| 93 | [francescobianco/dnsflush](https://github.com/francescobianco/dnsflush)  | 0 | 0 | 0 | 1 |  |
-| 94 | [francescobianco/docker-compose](https://github.com/francescobianco/docker-compose)  | 0 | 0 | 0 | 1 |  |
-| 95 | [francescobianco/docker-entrypoint.sh](https://github.com/francescobianco/docker-entrypoint.sh)  | 0 | 0 | 0 | 1 |  |
-| 96 | [francescobianco/docker-novnc](https://github.com/francescobianco/docker-novnc) [⚠️](https://github.com/francescobianco/docker-novnc "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 97 | [francescobianco/docker-per-windows](https://github.com/francescobianco/docker-per-windows)  | 0 | 0 | 0 | 1 |  |
-| 98 | [francescobianco/dothosts](https://github.com/francescobianco/dothosts)  | 0 | 0 | 0 | 1 |  |
-| 99 | [francescobianco/edition-jekyll-template](https://github.com/francescobianco/edition-jekyll-template)  | 0 | 0 | 0 | 1 |  |
-| 100 | [francescobianco/elasticsearch-php](https://github.com/francescobianco/elasticsearch-php) [⚠️](https://github.com/francescobianco/elasticsearch-php "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 101 | [francescobianco/elohim](https://github.com/francescobianco/elohim)  | 0 | 0 | 0 | 1 |  |
-| 102 | [francescobianco/env.sh](https://github.com/francescobianco/env.sh)  | 0 | 0 | 0 | 1 |  |
-| 103 | [francescobianco/error](https://github.com/francescobianco/error)  | 0 | 0 | 0 | 1 |  |
-| 104 | [francescobianco/eventitech](https://github.com/francescobianco/eventitech)  | 0 | 0 | 0 | 1 |  |
-| 105 | [francescobianco/fractal](https://github.com/francescobianco/fractal)  | 0 | 0 | 0 | 1 |  |
-| 106 | [francescobianco/francescobianco](https://github.com/francescobianco/francescobianco)  | 0 | 0 | 0 | 1 |  |
-| 107 | [francescobianco/francescobianco.github.io](https://github.com/francescobianco/francescobianco.github.io)  | 0 | 0 | 0 | 1 |  |
-| 108 | [francescobianco/fritzc](https://github.com/francescobianco/fritzc)  | 0 | 0 | 0 | 1 |  |
-| 109 | [francescobianco/generate-plantuml-action](https://github.com/francescobianco/generate-plantuml-action) [⚠️](https://github.com/francescobianco/generate-plantuml-action "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 110 | [francescobianco/gif](https://github.com/francescobianco/gif)  | 0 | 0 | 0 | 1 |  |
-| 111 | [francescobianco/git-login](https://github.com/francescobianco/git-login)  | 0 | 0 | 0 | 1 |  |
-| 112 | [francescobianco/github-growth](https://github.com/francescobianco/github-growth)  | 0 | 0 | 0 | 1 |  |
-| 113 | [francescobianco/github-project-issue](https://github.com/francescobianco/github-project-issue)  | 0 | 0 | 0 | 1 |  |
-| 114 | [francescobianco/github-showcase](https://github.com/francescobianco/github-showcase)  | 0 | 0 | 0 | 1 |  |
-| 115 | [francescobianco/gitprofile](https://github.com/francescobianco/gitprofile) [⚠️](https://github.com/francescobianco/gitprofile "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 116 | [francescobianco/gitscan](https://github.com/francescobianco/gitscan)  | 0 | 0 | 0 | 1 |  |
-| 117 | [francescobianco/gnome](https://github.com/francescobianco/gnome)  | 0 | 0 | 0 | 1 |  |
-| 118 | [francescobianco/gnosis.yafb.net](https://github.com/francescobianco/gnosis.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 119 | [francescobianco/goldencomrades-bio](https://github.com/francescobianco/goldencomrades-bio) [⚠️](https://github.com/francescobianco/goldencomrades-bio "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 120 | [francescobianco/google-calendar-script](https://github.com/francescobianco/google-calendar-script)  | 0 | 0 | 0 | 1 |  |
-| 121 | [francescobianco/hosts](https://github.com/francescobianco/hosts)  | 0 | 0 | 0 | 1 |  |
-| 122 | [francescobianco/idea](https://github.com/francescobianco/idea)  | 0 | 0 | 0 | 1 |  |
-| 123 | [francescobianco/il-libro-open-source-governance](https://github.com/francescobianco/il-libro-open-source-governance)  | 0 | 0 | 0 | 1 |  |
-| 124 | [francescobianco/ingegneria-del-software-in-italia](https://github.com/francescobianco/ingegneria-del-software-in-italia)  | 0 | 0 | 0 | 1 |  |
-| 125 | [francescobianco/its4youcrm](https://github.com/francescobianco/its4youcrm) [⚠️](https://github.com/francescobianco/its4youcrm "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 126 | [francescobianco/js2pdf](https://github.com/francescobianco/js2pdf)  | 0 | 0 | 0 | 1 |  |
-| 127 | [francescobianco/kipo](https://github.com/francescobianco/kipo)  | 0 | 0 | 0 | 1 |  |
-| 128 | [francescobianco/lab.tp.it](https://github.com/francescobianco/lab.tp.it)  | 0 | 0 | 0 | 1 |  |
-| 129 | [francescobianco/laravel](https://github.com/francescobianco/laravel) [⚠️](https://github.com/francescobianco/laravel "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 130 | [francescobianco/make.sh](https://github.com/francescobianco/make.sh)  | 0 | 0 | 0 | 1 |  |
-| 131 | [francescobianco/makefile](https://github.com/francescobianco/makefile)  | 0 | 0 | 0 | 1 |  |
-| 132 | [francescobianco/makefile-standard-targets](https://github.com/francescobianco/makefile-standard-targets)  | 0 | 0 | 0 | 1 |  |
-| 133 | [francescobianco/markdown-games](https://github.com/francescobianco/markdown-games)  | 0 | 0 | 0 | 1 |  |
-| 134 | [francescobianco/masterclass](https://github.com/francescobianco/masterclass)  | 0 | 0 | 0 | 1 |  |
-| 135 | [francescobianco/math](https://github.com/francescobianco/math)  | 0 | 0 | 0 | 1 |  |
-| 136 | [francescobianco/meet.yafb.net](https://github.com/francescobianco/meet.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 137 | [francescobianco/millennio](https://github.com/francescobianco/millennio)  | 0 | 0 | 0 | 1 |  |
-| 138 | [francescobianco/mush-demo](https://github.com/francescobianco/mush-demo)  | 0 | 0 | 0 | 1 |  |
-| 139 | [francescobianco/mush-index](https://github.com/francescobianco/mush-index)  | 0 | 0 | 0 | 1 |  |
-| 140 | [francescobianco/mush-mock](https://github.com/francescobianco/mush-mock)  | 0 | 0 | 0 | 1 |  |
-| 141 | [francescobianco/mush-packages](https://github.com/francescobianco/mush-packages)  | 0 | 0 | 0 | 1 |  |
-| 142 | [francescobianco/mush-plugins](https://github.com/francescobianco/mush-plugins)  | 0 | 0 | 0 | 1 |  |
-| 143 | [francescobianco/mush-youtube-demo](https://github.com/francescobianco/mush-youtube-demo)  | 0 | 0 | 0 | 1 |  |
-| 144 | [francescobianco/my](https://github.com/francescobianco/my)  | 0 | 0 | 0 | 1 |  |
-| 145 | [francescobianco/mybooks](https://github.com/francescobianco/mybooks)  | 0 | 0 | 0 | 1 |  |
-| 146 | [francescobianco/mynura](https://github.com/francescobianco/mynura)  | 0 | 0 | 0 | 1 |  |
-| 147 | [francescobianco/myown](https://github.com/francescobianco/myown)  | 0 | 0 | 0 | 1 |  |
-| 148 | [francescobianco/mysee](https://github.com/francescobianco/mysee)  | 0 | 0 | 0 | 1 |  |
-| 149 | [francescobianco/mysql-backup](https://github.com/francescobianco/mysql-backup)  | 0 | 0 | 0 | 1 |  |
-| 150 | [francescobianco/nautilus-scripts](https://github.com/francescobianco/nautilus-scripts)  | 0 | 0 | 0 | 1 |  |
-| 151 | [francescobianco/node-yaml](https://github.com/francescobianco/node-yaml) [⚠️](https://github.com/francescobianco/node-yaml "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 152 | [francescobianco/oauth2playground](https://github.com/francescobianco/oauth2playground)  | 0 | 0 | 0 | 1 |  |
-| 153 | [francescobianco/one-thing](https://github.com/francescobianco/one-thing)  | 0 | 0 | 0 | 1 |  |
-| 154 | [francescobianco/open-webui-cli](https://github.com/francescobianco/open-webui-cli)  | 0 | 0 | 0 | 1 |  |
-| 155 | [francescobianco/openapi-php-sdk-status](https://github.com/francescobianco/openapi-php-sdk-status)  | 0 | 0 | 0 | 1 |  |
-| 156 | [francescobianco/openapi-token-manager](https://github.com/francescobianco/openapi-token-manager)  | 0 | 0 | 0 | 1 |  |
-| 157 | [francescobianco/opencola](https://github.com/francescobianco/opencola)  | 0 | 0 | 0 | 1 |  |
-| 158 | [francescobianco/opensourcecafe](https://github.com/francescobianco/opensourcecafe)  | 0 | 0 | 0 | 1 |  |
-| 159 | [francescobianco/packbase](https://github.com/francescobianco/packbase)  | 0 | 0 | 0 | 1 |  |
-| 160 | [francescobianco/pagecompare](https://github.com/francescobianco/pagecompare)  | 0 | 0 | 0 | 1 |  |
-| 161 | [francescobianco/parrot0](https://github.com/francescobianco/parrot0)  | 0 | 0 | 0 | 1 |  |
-| 162 | [francescobianco/pbm](https://github.com/francescobianco/pbm)  | 0 | 0 | 0 | 1 |  |
-| 163 | [francescobianco/personalbranding](https://github.com/francescobianco/personalbranding)  | 0 | 0 | 0 | 1 |  |
-| 164 | [francescobianco/php-imap-client](https://github.com/francescobianco/php-imap-client)  | 0 | 0 | 0 | 1 |  |
-| 165 | [francescobianco/php-imap2-demo](https://github.com/francescobianco/php-imap2-demo) [⚠️](https://github.com/francescobianco/php-imap2-demo "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 166 | [francescobianco/phpstorm](https://github.com/francescobianco/phpstorm)  | 0 | 0 | 0 | 1 |  |
-| 167 | [francescobianco/piku.lab.tp.it](https://github.com/francescobianco/piku.lab.tp.it)  | 0 | 0 | 0 | 1 |  |
-| 168 | [francescobianco/pikuman](https://github.com/francescobianco/pikuman)  | 0 | 0 | 0 | 1 |  |
-| 169 | [francescobianco/pm](https://github.com/francescobianco/pm)  | 0 | 0 | 0 | 1 |  |
-| 170 | [francescobianco/pocketbase-cli](https://github.com/francescobianco/pocketbase-cli)  | 0 | 0 | 0 | 1 |  |
-| 171 | [francescobianco/podman-security-bench](https://github.com/francescobianco/podman-security-bench)  | 0 | 0 | 0 | 1 |  |
-| 172 | [francescobianco/polyfill](https://github.com/francescobianco/polyfill)  | 0 | 0 | 0 | 1 |  |
-| 173 | [francescobianco/polyfill-php80](https://github.com/francescobianco/polyfill-php80)  | 0 | 0 | 0 | 1 |  |
-| 174 | [francescobianco/posts](https://github.com/francescobianco/posts)  | 0 | 0 | 0 | 1 |  |
-| 175 | [francescobianco/pragmatic-developer-experience](https://github.com/francescobianco/pragmatic-developer-experience)  | 0 | 0 | 0 | 1 |  |
-| 176 | [francescobianco/proto-app](https://github.com/francescobianco/proto-app)  | 0 | 0 | 0 | 1 |  |
-| 177 | [francescobianco/qchess](https://github.com/francescobianco/qchess)  | 0 | 0 | 0 | 1 |  |
-| 178 | [francescobianco/rec0](https://github.com/francescobianco/rec0)  | 0 | 0 | 0 | 1 |  |
-| 179 | [francescobianco/responsive-html-email-template](https://github.com/francescobianco/responsive-html-email-template) [⚠️](https://github.com/francescobianco/responsive-html-email-template "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 180 | [francescobianco/restfox](https://github.com/francescobianco/restfox)  | 0 | 0 | 0 | 1 |  |
-| 181 | [francescobianco/roundcubemail](https://github.com/francescobianco/roundcubemail)  | 0 | 0 | 0 | 1 |  |
-| 182 | [francescobianco/s](https://github.com/francescobianco/s)  | 0 | 0 | 0 | 1 |  |
-| 183 | [francescobianco/scacchi-formula-6](https://github.com/francescobianco/scacchi-formula-6)  | 0 | 0 | 0 | 1 |  |
-| 184 | [francescobianco/screensheet](https://github.com/francescobianco/screensheet)  | 0 | 0 | 0 | 1 |  |
-| 185 | [francescobianco/selecting-the-best-llm](https://github.com/francescobianco/selecting-the-best-llm)  | 0 | 0 | 0 | 1 |  |
-| 186 | [francescobianco/sev-utils](https://github.com/francescobianco/sev-utils)  | 0 | 0 | 0 | 1 |  |
-| 187 | [francescobianco/sftpgo](https://github.com/francescobianco/sftpgo)  | 0 | 0 | 0 | 1 |  |
-| 188 | [francescobianco/shell-programming](https://github.com/francescobianco/shell-programming)  | 0 | 0 | 0 | 1 |  |
-| 189 | [francescobianco/shellcast](https://github.com/francescobianco/shellcast)  | 0 | 0 | 0 | 1 |  |
-| 190 | [francescobianco/sinmachine](https://github.com/francescobianco/sinmachine)  | 0 | 0 | 0 | 1 |  |
-| 191 | [francescobianco/sissa](https://github.com/francescobianco/sissa)  | 0 | 0 | 0 | 1 |  |
-| 192 | [francescobianco/spotlight.yafb.net](https://github.com/francescobianco/spotlight.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 193 | [francescobianco/squaresense](https://github.com/francescobianco/squaresense)  | 0 | 0 | 0 | 1 |  |
-| 194 | [francescobianco/sviluppare-su-vtiger](https://github.com/francescobianco/sviluppare-su-vtiger)  | 0 | 0 | 0 | 1 |  |
-| 195 | [francescobianco/tenthreads](https://github.com/francescobianco/tenthreads)  | 0 | 0 | 0 | 1 |  |
-| 196 | [francescobianco/tilde.yafb.net](https://github.com/francescobianco/tilde.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 197 | [francescobianco/tokenpot](https://github.com/francescobianco/tokenpot)  | 0 | 0 | 0 | 1 |  |
-| 198 | [francescobianco/tools.yafb.net](https://github.com/francescobianco/tools.yafb.net)  | 0 | 0 | 0 | 1 |  |
-| 199 | [francescobianco/tpkg](https://github.com/francescobianco/tpkg)  | 0 | 0 | 0 | 1 |  |
-| 200 | [francescobianco/ui](https://github.com/francescobianco/ui) [⚠️](https://github.com/francescobianco/ui "Problem with default branch") | 0 | 0 | 0 | 1 |  |
-| 201 | [francescobianco/varlint](https://github.com/francescobianco/varlint)  | 0 | 0 | 0 | 1 |  |
-| 202 | [francescobianco/viera-rebord](https://github.com/francescobianco/viera-rebord)  | 0 | 0 | 0 | 1 |  |
-| 203 | [francescobianco/visichess](https://github.com/francescobianco/visichess)  | 0 | 0 | 0 | 1 |  |
-| 204 | [francescobianco/vps-supervisor](https://github.com/francescobianco/vps-supervisor)  | 0 | 0 | 0 | 1 |  |
-| 205 | [francescobianco/waproxy](https://github.com/francescobianco/waproxy)  | 0 | 0 | 0 | 1 |  |
+| 1 | [francescobianco/pragma-chess](https://github.com/francescobianco/pragma-chess)  | 34 | 45 | 7 | 10 |  |
+| 2 | [francescobianco/rap](https://github.com/francescobianco/rap)  | 3 | 3 | 1 | 4 | 🟩 |
+| 3 | [francescobianco/catalogo-libri-scacchi](https://github.com/francescobianco/catalogo-libri-scacchi)  | 2 | 3 | 1 | 0 | 🟩 |
+| 4 | [francescobianco/aiquota](https://github.com/francescobianco/aiquota)  | 2 | 2 | 2 | 3 | 🟥 |
+| 5 | [francescobianco/matrix-theme](https://github.com/francescobianco/matrix-theme)  | 2 | 2 | 1 | 4 | 🟥 |
+| 6 | [francescobianco/riemann-hypothesis](https://github.com/francescobianco/riemann-hypothesis)  | 2 | 2 | 1 | 0 | 🟥 |
+| 7 | [francescobianco/speaker](https://github.com/francescobianco/speaker)  | 2 | 2 | 1 | 0 | 🟩 |
+| 8 | [francescobianco/id115u](https://github.com/francescobianco/id115u)  | 1 | 3 | 1 | 1 | 🟥 |
+| 9 | [francescobianco/piper](https://github.com/francescobianco/piper)  | 1 | 2 | 1 | 1 | 🟩 |
+| 10 | [francescobianco/github-traffic](https://github.com/francescobianco/github-traffic)  | 1 | 1 | 1 | 4 | 🟩 |
+| 11 | [francescobianco/elementi-di-strategia-negli-scacchi-moderni](https://github.com/francescobianco/elementi-di-strategia-negli-scacchi-moderni)  | 1 | 1 | 1 | 3 | 🟩 |
+| 12 | [francescobianco/openelo](https://github.com/francescobianco/openelo)  | 1 | 1 | 1 | 2 | 🟩 |
+| 13 | [francescobianco/pragma-chess-data](https://github.com/francescobianco/pragma-chess-data)  | 1 | 1 | 1 | 2 | 🟩 |
+| 14 | [francescobianco/btproxy](https://github.com/francescobianco/btproxy)  | 1 | 1 | 1 | 1 | 🟩 |
+| 15 | [francescobianco/git-popper](https://github.com/francescobianco/git-popper)  | 1 | 1 | 1 | 1 | 🟥 |
+| 16 | [francescobianco/gnome-second-monitor-toggle](https://github.com/francescobianco/gnome-second-monitor-toggle)  | 1 | 1 | 1 | 1 | 🟥 |
+| 17 | [francescobianco/mmap](https://github.com/francescobianco/mmap)  | 1 | 1 | 1 | 1 | 🟥 |
+| 18 | [francescobianco/podman-security-bench](https://github.com/francescobianco/podman-security-bench)  | 1 | 1 | 1 | 1 | 🟩 |
+| 19 | [francescobianco/waproxy](https://github.com/francescobianco/waproxy)  | 1 | 1 | 1 | 1 | 🟩 |
+| 20 | [francescobianco/calculator-computer](https://github.com/francescobianco/calculator-computer)  | 1 | 1 | 1 | 0 | 🟥 |
+| 21 | [francescobianco/cphi](https://github.com/francescobianco/cphi)  | 1 | 1 | 1 | 0 | 🟩 |
+| 22 | [francescobianco/id115plus](https://github.com/francescobianco/id115plus)  | 1 | 1 | 1 | 0 | 🟥 |
+| 23 | [francescobianco/xiaomi-ac1200](https://github.com/francescobianco/xiaomi-ac1200)  | 1 | 1 | 1 | 0 | 🟥 |
+| 24 | [francescobianco/shell-output-guidelines](https://github.com/francescobianco/shell-output-guidelines)  | 0 | 0 | 0 | 10 |  |
+| 25 | [francescobianco/hookpool](https://github.com/francescobianco/hookpool)  | 0 | 0 | 0 | 4 |  |
+| 26 | [francescobianco/vintage](https://github.com/francescobianco/vintage)  | 0 | 0 | 0 | 4 |  |
+| 27 | [francescobianco/blackbox](https://github.com/francescobianco/blackbox)  | 0 | 0 | 0 | 3 |  |
+| 28 | [francescobianco/jekyll-html-pages](https://github.com/francescobianco/jekyll-html-pages)  | 0 | 0 | 0 | 3 |  |
+| 29 | [francescobianco/linkedin.sh](https://github.com/francescobianco/linkedin.sh)  | 0 | 0 | 0 | 3 |  |
+| 30 | [francescobianco/rtail](https://github.com/francescobianco/rtail) [⚠️](https://github.com/francescobianco/rtail "Problem with default branch") | 0 | 0 | 0 | 3 |  |
+| 31 | [francescobianco/seagrass-lang](https://github.com/francescobianco/seagrass-lang)  | 0 | 0 | 0 | 3 |  |
+| 32 | [francescobianco/agentgrid](https://github.com/francescobianco/agentgrid)  | 0 | 0 | 0 | 2 |  |
+| 33 | [francescobianco/assets](https://github.com/francescobianco/assets)  | 0 | 0 | 0 | 2 |  |
+| 34 | [francescobianco/cheshire-cat](https://github.com/francescobianco/cheshire-cat)  | 0 | 0 | 0 | 2 |  |
+| 35 | [francescobianco/chess-stamp-history](https://github.com/francescobianco/chess-stamp-history)  | 0 | 0 | 0 | 2 |  |
+| 36 | [francescobianco/francesco-bianco-speaker.yafb.net](https://github.com/francescobianco/francesco-bianco-speaker.yafb.net) [⚠️](https://github.com/francescobianco/francesco-bianco-speaker.yafb.net "Problem with default branch") | 0 | 0 | 0 | 2 |  |
+| 37 | [francescobianco/github.yafb.net](https://github.com/francescobianco/github.yafb.net)  | 0 | 0 | 0 | 2 |  |
+| 38 | [francescobianco/hardcode.blog](https://github.com/francescobianco/hardcode.blog)  | 0 | 0 | 0 | 2 |  |
+| 39 | [francescobianco/json-grid-syntax](https://github.com/francescobianco/json-grid-syntax)  | 0 | 0 | 0 | 2 |  |
+| 40 | [francescobianco/lastchanges](https://github.com/francescobianco/lastchanges)  | 0 | 0 | 0 | 2 |  |
+| 41 | [francescobianco/profile-check](https://github.com/francescobianco/profile-check)  | 0 | 0 | 0 | 2 |  |
+| 42 | [francescobianco/qbasic](https://github.com/francescobianco/qbasic) [⚠️](https://github.com/francescobianco/qbasic "Problem with default branch") | 0 | 0 | 0 | 2 |  |
+| 43 | [francescobianco/techfeed](https://github.com/francescobianco/techfeed)  | 0 | 0 | 0 | 2 |  |
+| 44 | [francescobianco/Slim-Symfony-Dic](https://github.com/francescobianco/Slim-Symfony-Dic) [⚠️](https://github.com/francescobianco/Slim-Symfony-Dic "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 45 | [francescobianco/TB-7504X](https://github.com/francescobianco/TB-7504X)  | 0 | 0 | 0 | 1 |  |
+| 46 | [francescobianco/acurl](https://github.com/francescobianco/acurl)  | 0 | 0 | 0 | 1 |  |
+| 47 | [francescobianco/aeterna](https://github.com/francescobianco/aeterna)  | 0 | 0 | 0 | 1 |  |
+| 48 | [francescobianco/age-of-developers](https://github.com/francescobianco/age-of-developers)  | 0 | 0 | 0 | 1 |  |
+| 49 | [francescobianco/agentcontainer](https://github.com/francescobianco/agentcontainer)  | 0 | 0 | 0 | 1 |  |
+| 50 | [francescobianco/alphabetor](https://github.com/francescobianco/alphabetor)  | 0 | 0 | 0 | 1 |  |
+| 51 | [francescobianco/arxiv](https://github.com/francescobianco/arxiv)  | 0 | 0 | 0 | 1 |  |
+| 52 | [francescobianco/awesome-agent-skills](https://github.com/francescobianco/awesome-agent-skills)  | 0 | 0 | 0 | 1 |  |
+| 53 | [francescobianco/awesome-api](https://github.com/francescobianco/awesome-api) [⚠️](https://github.com/francescobianco/awesome-api "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 54 | [francescobianco/awesome-bash](https://github.com/francescobianco/awesome-bash) [⚠️](https://github.com/francescobianco/awesome-bash "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 55 | [francescobianco/awesome-documentation-tools](https://github.com/francescobianco/awesome-documentation-tools) [⚠️](https://github.com/francescobianco/awesome-documentation-tools "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 56 | [francescobianco/awesome-hacktoberfest-2026](https://github.com/francescobianco/awesome-hacktoberfest-2026) [⚠️](https://github.com/francescobianco/awesome-hacktoberfest-2026 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 57 | [francescobianco/awesome-italia-opensource](https://github.com/francescobianco/awesome-italia-opensource)  | 0 | 0 | 0 | 1 |  |
+| 58 | [francescobianco/awesome-nocode-lowcode-1](https://github.com/francescobianco/awesome-nocode-lowcode-1)  | 0 | 0 | 0 | 1 |  |
+| 59 | [francescobianco/awesome-openapi3](https://github.com/francescobianco/awesome-openapi3) [⚠️](https://github.com/francescobianco/awesome-openapi3 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 60 | [francescobianco/awesome-php](https://github.com/francescobianco/awesome-php) [⚠️](https://github.com/francescobianco/awesome-php "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 61 | [francescobianco/awesome-rest](https://github.com/francescobianco/awesome-rest) [⚠️](https://github.com/francescobianco/awesome-rest "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 62 | [francescobianco/awesome-shell](https://github.com/francescobianco/awesome-shell) [⚠️](https://github.com/francescobianco/awesome-shell "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 63 | [francescobianco/awesome-shell-1](https://github.com/francescobianco/awesome-shell-1) [⚠️](https://github.com/francescobianco/awesome-shell-1 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 64 | [francescobianco/awesome-swagger](https://github.com/francescobianco/awesome-swagger) [⚠️](https://github.com/francescobianco/awesome-swagger "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 65 | [francescobianco/awesome-swagger-1](https://github.com/francescobianco/awesome-swagger-1) [⚠️](https://github.com/francescobianco/awesome-swagger-1 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 66 | [francescobianco/awesome-term-analysis](https://github.com/francescobianco/awesome-term-analysis)  | 0 | 0 | 0 | 1 |  |
+| 67 | [francescobianco/awesome-vtiger](https://github.com/francescobianco/awesome-vtiger)  | 0 | 0 | 0 | 1 |  |
+| 68 | [francescobianco/awesome-yaml](https://github.com/francescobianco/awesome-yaml) [⚠️](https://github.com/francescobianco/awesome-yaml "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 69 | [francescobianco/awesome-yaml-1](https://github.com/francescobianco/awesome-yaml-1) [⚠️](https://github.com/francescobianco/awesome-yaml-1 "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 70 | [francescobianco/aws-sdk-php-laravel](https://github.com/francescobianco/aws-sdk-php-laravel) [⚠️](https://github.com/francescobianco/aws-sdk-php-laravel "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 71 | [francescobianco/beautiful-jekyll](https://github.com/francescobianco/beautiful-jekyll) [⚠️](https://github.com/francescobianco/beautiful-jekyll "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 72 | [francescobianco/billy-ray](https://github.com/francescobianco/billy-ray)  | 0 | 0 | 0 | 1 |  |
+| 73 | [francescobianco/bio](https://github.com/francescobianco/bio)  | 0 | 0 | 0 | 1 |  |
+| 74 | [francescobianco/bitnet](https://github.com/francescobianco/bitnet)  | 0 | 0 | 0 | 1 |  |
+| 75 | [francescobianco/blue-oyster-cult](https://github.com/francescobianco/blue-oyster-cult)  | 0 | 0 | 0 | 1 |  |
+| 76 | [francescobianco/books.codementor.it](https://github.com/francescobianco/books.codementor.it)  | 0 | 0 | 0 | 1 |  |
+| 77 | [francescobianco/books.yafb.net](https://github.com/francescobianco/books.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 78 | [francescobianco/brailletouch](https://github.com/francescobianco/brailletouch)  | 0 | 0 | 0 | 1 |  |
+| 79 | [francescobianco/btproxy.old](https://github.com/francescobianco/btproxy.old)  | 0 | 0 | 0 | 1 |  |
+| 80 | [francescobianco/bulk](https://github.com/francescobianco/bulk)  | 0 | 0 | 0 | 1 |  |
+| 81 | [francescobianco/cargo](https://github.com/francescobianco/cargo) [⚠️](https://github.com/francescobianco/cargo "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 82 | [francescobianco/chargelog](https://github.com/francescobianco/chargelog)  | 0 | 0 | 0 | 1 |  |
+| 83 | [francescobianco/clenv](https://github.com/francescobianco/clenv)  | 0 | 0 | 0 | 1 |  |
+| 84 | [francescobianco/codex-usage](https://github.com/francescobianco/codex-usage)  | 0 | 0 | 0 | 1 |  |
+| 85 | [francescobianco/convcommit](https://github.com/francescobianco/convcommit)  | 0 | 0 | 0 | 1 |  |
+| 86 | [francescobianco/curriculum-vitae-scacchistico](https://github.com/francescobianco/curriculum-vitae-scacchistico)  | 0 | 0 | 0 | 1 |  |
+| 87 | [francescobianco/data.yafb.net](https://github.com/francescobianco/data.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 88 | [francescobianco/dati.lab.tp.it](https://github.com/francescobianco/dati.lab.tp.it)  | 0 | 0 | 0 | 1 |  |
+| 89 | [francescobianco/define](https://github.com/francescobianco/define)  | 0 | 0 | 0 | 1 |  |
+| 90 | [francescobianco/design-problems](https://github.com/francescobianco/design-problems)  | 0 | 0 | 0 | 1 |  |
+| 91 | [francescobianco/developerexperience](https://github.com/francescobianco/developerexperience)  | 0 | 0 | 0 | 1 |  |
+| 92 | [francescobianco/devices](https://github.com/francescobianco/devices)  | 0 | 0 | 0 | 1 |  |
+| 93 | [francescobianco/devops-score](https://github.com/francescobianco/devops-score)  | 0 | 0 | 0 | 1 |  |
+| 94 | [francescobianco/dnsflush](https://github.com/francescobianco/dnsflush)  | 0 | 0 | 0 | 1 |  |
+| 95 | [francescobianco/docker-compose](https://github.com/francescobianco/docker-compose)  | 0 | 0 | 0 | 1 |  |
+| 96 | [francescobianco/docker-entrypoint.sh](https://github.com/francescobianco/docker-entrypoint.sh)  | 0 | 0 | 0 | 1 |  |
+| 97 | [francescobianco/docker-novnc](https://github.com/francescobianco/docker-novnc) [⚠️](https://github.com/francescobianco/docker-novnc "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 98 | [francescobianco/docker-per-windows](https://github.com/francescobianco/docker-per-windows)  | 0 | 0 | 0 | 1 |  |
+| 99 | [francescobianco/dothosts](https://github.com/francescobianco/dothosts)  | 0 | 0 | 0 | 1 |  |
+| 100 | [francescobianco/edition-jekyll-template](https://github.com/francescobianco/edition-jekyll-template)  | 0 | 0 | 0 | 1 |  |
+| 101 | [francescobianco/elasticsearch-php](https://github.com/francescobianco/elasticsearch-php) [⚠️](https://github.com/francescobianco/elasticsearch-php "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 102 | [francescobianco/elohim](https://github.com/francescobianco/elohim)  | 0 | 0 | 0 | 1 |  |
+| 103 | [francescobianco/env.sh](https://github.com/francescobianco/env.sh)  | 0 | 0 | 0 | 1 |  |
+| 104 | [francescobianco/error](https://github.com/francescobianco/error)  | 0 | 0 | 0 | 1 |  |
+| 105 | [francescobianco/eventitech](https://github.com/francescobianco/eventitech)  | 0 | 0 | 0 | 1 |  |
+| 106 | [francescobianco/fractal](https://github.com/francescobianco/fractal)  | 0 | 0 | 0 | 1 |  |
+| 107 | [francescobianco/francescobianco](https://github.com/francescobianco/francescobianco)  | 0 | 0 | 0 | 1 |  |
+| 108 | [francescobianco/francescobianco.github.io](https://github.com/francescobianco/francescobianco.github.io)  | 0 | 0 | 0 | 1 |  |
+| 109 | [francescobianco/fritzc](https://github.com/francescobianco/fritzc)  | 0 | 0 | 0 | 1 |  |
+| 110 | [francescobianco/generate-plantuml-action](https://github.com/francescobianco/generate-plantuml-action) [⚠️](https://github.com/francescobianco/generate-plantuml-action "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 111 | [francescobianco/gif](https://github.com/francescobianco/gif)  | 0 | 0 | 0 | 1 |  |
+| 112 | [francescobianco/git-login](https://github.com/francescobianco/git-login)  | 0 | 0 | 0 | 1 |  |
+| 113 | [francescobianco/github-growth](https://github.com/francescobianco/github-growth)  | 0 | 0 | 0 | 1 |  |
+| 114 | [francescobianco/github-project-issue](https://github.com/francescobianco/github-project-issue)  | 0 | 0 | 0 | 1 |  |
+| 115 | [francescobianco/github-showcase](https://github.com/francescobianco/github-showcase)  | 0 | 0 | 0 | 1 |  |
+| 116 | [francescobianco/gitprofile](https://github.com/francescobianco/gitprofile) [⚠️](https://github.com/francescobianco/gitprofile "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 117 | [francescobianco/gitscan](https://github.com/francescobianco/gitscan)  | 0 | 0 | 0 | 1 |  |
+| 118 | [francescobianco/gnome](https://github.com/francescobianco/gnome)  | 0 | 0 | 0 | 1 |  |
+| 119 | [francescobianco/gnosis.yafb.net](https://github.com/francescobianco/gnosis.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 120 | [francescobianco/goldencomrades-bio](https://github.com/francescobianco/goldencomrades-bio) [⚠️](https://github.com/francescobianco/goldencomrades-bio "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 121 | [francescobianco/google-calendar-script](https://github.com/francescobianco/google-calendar-script)  | 0 | 0 | 0 | 1 |  |
+| 122 | [francescobianco/hosts](https://github.com/francescobianco/hosts)  | 0 | 0 | 0 | 1 |  |
+| 123 | [francescobianco/idea](https://github.com/francescobianco/idea)  | 0 | 0 | 0 | 1 |  |
+| 124 | [francescobianco/il-libro-open-source-governance](https://github.com/francescobianco/il-libro-open-source-governance)  | 0 | 0 | 0 | 1 |  |
+| 125 | [francescobianco/ingegneria-del-software-in-italia](https://github.com/francescobianco/ingegneria-del-software-in-italia)  | 0 | 0 | 0 | 1 |  |
+| 126 | [francescobianco/its4youcrm](https://github.com/francescobianco/its4youcrm) [⚠️](https://github.com/francescobianco/its4youcrm "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 127 | [francescobianco/js2pdf](https://github.com/francescobianco/js2pdf)  | 0 | 0 | 0 | 1 |  |
+| 128 | [francescobianco/kipo](https://github.com/francescobianco/kipo)  | 0 | 0 | 0 | 1 |  |
+| 129 | [francescobianco/lab.tp.it](https://github.com/francescobianco/lab.tp.it)  | 0 | 0 | 0 | 1 |  |
+| 130 | [francescobianco/lanman](https://github.com/francescobianco/lanman)  | 0 | 0 | 0 | 1 |  |
+| 131 | [francescobianco/laravel](https://github.com/francescobianco/laravel) [⚠️](https://github.com/francescobianco/laravel "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 132 | [francescobianco/lettera-sulla-deontologia-informatica](https://github.com/francescobianco/lettera-sulla-deontologia-informatica)  | 0 | 0 | 0 | 1 |  |
+| 133 | [francescobianco/make.sh](https://github.com/francescobianco/make.sh)  | 0 | 0 | 0 | 1 |  |
+| 134 | [francescobianco/makefile](https://github.com/francescobianco/makefile)  | 0 | 0 | 0 | 1 |  |
+| 135 | [francescobianco/makefile-standard-targets](https://github.com/francescobianco/makefile-standard-targets)  | 0 | 0 | 0 | 1 |  |
+| 136 | [francescobianco/markdown-games](https://github.com/francescobianco/markdown-games)  | 0 | 0 | 0 | 1 |  |
+| 137 | [francescobianco/masterclass](https://github.com/francescobianco/masterclass)  | 0 | 0 | 0 | 1 |  |
+| 138 | [francescobianco/math](https://github.com/francescobianco/math)  | 0 | 0 | 0 | 1 |  |
+| 139 | [francescobianco/meet.yafb.net](https://github.com/francescobianco/meet.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 140 | [francescobianco/millennio](https://github.com/francescobianco/millennio)  | 0 | 0 | 0 | 1 |  |
+| 141 | [francescobianco/mush-demo](https://github.com/francescobianco/mush-demo)  | 0 | 0 | 0 | 1 |  |
+| 142 | [francescobianco/mush-index](https://github.com/francescobianco/mush-index)  | 0 | 0 | 0 | 1 |  |
+| 143 | [francescobianco/mush-mock](https://github.com/francescobianco/mush-mock)  | 0 | 0 | 0 | 1 |  |
+| 144 | [francescobianco/mush-packages](https://github.com/francescobianco/mush-packages)  | 0 | 0 | 0 | 1 |  |
+| 145 | [francescobianco/mush-plugins](https://github.com/francescobianco/mush-plugins)  | 0 | 0 | 0 | 1 |  |
+| 146 | [francescobianco/mush-youtube-demo](https://github.com/francescobianco/mush-youtube-demo)  | 0 | 0 | 0 | 1 |  |
+| 147 | [francescobianco/my](https://github.com/francescobianco/my)  | 0 | 0 | 0 | 1 |  |
+| 148 | [francescobianco/mybooks](https://github.com/francescobianco/mybooks)  | 0 | 0 | 0 | 1 |  |
+| 149 | [francescobianco/mynura](https://github.com/francescobianco/mynura)  | 0 | 0 | 0 | 1 |  |
+| 150 | [francescobianco/myown](https://github.com/francescobianco/myown)  | 0 | 0 | 0 | 1 |  |
+| 151 | [francescobianco/mysee](https://github.com/francescobianco/mysee)  | 0 | 0 | 0 | 1 |  |
+| 152 | [francescobianco/mysql-backup](https://github.com/francescobianco/mysql-backup)  | 0 | 0 | 0 | 1 |  |
+| 153 | [francescobianco/nautilus-scripts](https://github.com/francescobianco/nautilus-scripts)  | 0 | 0 | 0 | 1 |  |
+| 154 | [francescobianco/node-yaml](https://github.com/francescobianco/node-yaml) [⚠️](https://github.com/francescobianco/node-yaml "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 155 | [francescobianco/oauth2playground](https://github.com/francescobianco/oauth2playground)  | 0 | 0 | 0 | 1 |  |
+| 156 | [francescobianco/one-thing](https://github.com/francescobianco/one-thing)  | 0 | 0 | 0 | 1 |  |
+| 157 | [francescobianco/open-webui-cli](https://github.com/francescobianco/open-webui-cli)  | 0 | 0 | 0 | 1 |  |
+| 158 | [francescobianco/openapi-php-sdk-status](https://github.com/francescobianco/openapi-php-sdk-status)  | 0 | 0 | 0 | 1 |  |
+| 159 | [francescobianco/openapi-token-manager](https://github.com/francescobianco/openapi-token-manager)  | 0 | 0 | 0 | 1 |  |
+| 160 | [francescobianco/opencola](https://github.com/francescobianco/opencola)  | 0 | 0 | 0 | 1 |  |
+| 161 | [francescobianco/opensourcecafe](https://github.com/francescobianco/opensourcecafe)  | 0 | 0 | 0 | 1 |  |
+| 162 | [francescobianco/packbase](https://github.com/francescobianco/packbase)  | 0 | 0 | 0 | 1 |  |
+| 163 | [francescobianco/pagecompare](https://github.com/francescobianco/pagecompare)  | 0 | 0 | 0 | 1 |  |
+| 164 | [francescobianco/parrot0](https://github.com/francescobianco/parrot0)  | 0 | 0 | 0 | 1 |  |
+| 165 | [francescobianco/pbm](https://github.com/francescobianco/pbm)  | 0 | 0 | 0 | 1 |  |
+| 166 | [francescobianco/personalbranding](https://github.com/francescobianco/personalbranding)  | 0 | 0 | 0 | 1 |  |
+| 167 | [francescobianco/php-imap-client](https://github.com/francescobianco/php-imap-client)  | 0 | 0 | 0 | 1 |  |
+| 168 | [francescobianco/php-imap2-demo](https://github.com/francescobianco/php-imap2-demo) [⚠️](https://github.com/francescobianco/php-imap2-demo "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 169 | [francescobianco/phpstorm](https://github.com/francescobianco/phpstorm)  | 0 | 0 | 0 | 1 |  |
+| 170 | [francescobianco/piku.lab.tp.it](https://github.com/francescobianco/piku.lab.tp.it)  | 0 | 0 | 0 | 1 |  |
+| 171 | [francescobianco/pikuman](https://github.com/francescobianco/pikuman)  | 0 | 0 | 0 | 1 |  |
+| 172 | [francescobianco/pm](https://github.com/francescobianco/pm)  | 0 | 0 | 0 | 1 |  |
+| 173 | [francescobianco/pocketbase-cli](https://github.com/francescobianco/pocketbase-cli)  | 0 | 0 | 0 | 1 |  |
+| 174 | [francescobianco/polyfill](https://github.com/francescobianco/polyfill)  | 0 | 0 | 0 | 1 |  |
+| 175 | [francescobianco/polyfill-php80](https://github.com/francescobianco/polyfill-php80)  | 0 | 0 | 0 | 1 |  |
+| 176 | [francescobianco/posts](https://github.com/francescobianco/posts)  | 0 | 0 | 0 | 1 |  |
+| 177 | [francescobianco/pragmatic-developer-experience](https://github.com/francescobianco/pragmatic-developer-experience)  | 0 | 0 | 0 | 1 |  |
+| 178 | [francescobianco/qchess](https://github.com/francescobianco/qchess)  | 0 | 0 | 0 | 1 |  |
+| 179 | [francescobianco/rec0](https://github.com/francescobianco/rec0)  | 0 | 0 | 0 | 1 |  |
+| 180 | [francescobianco/responsive-html-email-template](https://github.com/francescobianco/responsive-html-email-template) [⚠️](https://github.com/francescobianco/responsive-html-email-template "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 181 | [francescobianco/restfox](https://github.com/francescobianco/restfox)  | 0 | 0 | 0 | 1 |  |
+| 182 | [francescobianco/roundcubemail](https://github.com/francescobianco/roundcubemail)  | 0 | 0 | 0 | 1 |  |
+| 183 | [francescobianco/s](https://github.com/francescobianco/s)  | 0 | 0 | 0 | 1 |  |
+| 184 | [francescobianco/scacchi-formula-6](https://github.com/francescobianco/scacchi-formula-6)  | 0 | 0 | 0 | 1 |  |
+| 185 | [francescobianco/screensheet](https://github.com/francescobianco/screensheet)  | 0 | 0 | 0 | 1 |  |
+| 186 | [francescobianco/selecting-the-best-llm](https://github.com/francescobianco/selecting-the-best-llm)  | 0 | 0 | 0 | 1 |  |
+| 187 | [francescobianco/sev-utils](https://github.com/francescobianco/sev-utils)  | 0 | 0 | 0 | 1 |  |
+| 188 | [francescobianco/sftpgo](https://github.com/francescobianco/sftpgo)  | 0 | 0 | 0 | 1 |  |
+| 189 | [francescobianco/shell-programming](https://github.com/francescobianco/shell-programming)  | 0 | 0 | 0 | 1 |  |
+| 190 | [francescobianco/shellcast](https://github.com/francescobianco/shellcast)  | 0 | 0 | 0 | 1 |  |
+| 191 | [francescobianco/sinmachine](https://github.com/francescobianco/sinmachine)  | 0 | 0 | 0 | 1 |  |
+| 192 | [francescobianco/sissa](https://github.com/francescobianco/sissa)  | 0 | 0 | 0 | 1 |  |
+| 193 | [francescobianco/spotlight.yafb.net](https://github.com/francescobianco/spotlight.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 194 | [francescobianco/squaresense](https://github.com/francescobianco/squaresense)  | 0 | 0 | 0 | 1 |  |
+| 195 | [francescobianco/sviluppare-su-vtiger](https://github.com/francescobianco/sviluppare-su-vtiger)  | 0 | 0 | 0 | 1 |  |
+| 196 | [francescobianco/tenthreads](https://github.com/francescobianco/tenthreads)  | 0 | 0 | 0 | 1 |  |
+| 197 | [francescobianco/tilde.yafb.net](https://github.com/francescobianco/tilde.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 198 | [francescobianco/tokenpot](https://github.com/francescobianco/tokenpot)  | 0 | 0 | 0 | 1 |  |
+| 199 | [francescobianco/tools.yafb.net](https://github.com/francescobianco/tools.yafb.net)  | 0 | 0 | 0 | 1 |  |
+| 200 | [francescobianco/tpkg](https://github.com/francescobianco/tpkg)  | 0 | 0 | 0 | 1 |  |
+| 201 | [francescobianco/ui](https://github.com/francescobianco/ui) [⚠️](https://github.com/francescobianco/ui "Problem with default branch") | 0 | 0 | 0 | 1 |  |
+| 202 | [francescobianco/varlint](https://github.com/francescobianco/varlint)  | 0 | 0 | 0 | 1 |  |
+| 203 | [francescobianco/viera-rebord](https://github.com/francescobianco/viera-rebord)  | 0 | 0 | 0 | 1 |  |
+| 204 | [francescobianco/visichess](https://github.com/francescobianco/visichess)  | 0 | 0 | 0 | 1 |  |
+| 205 | [francescobianco/vps-supervisor](https://github.com/francescobianco/vps-supervisor)  | 0 | 0 | 0 | 1 |  |
 | 206 | [francescobianco/webpack](https://github.com/francescobianco/webpack)  | 0 | 0 | 0 | 1 |  |
 | 207 | [francescobianco/websocket-json-stream](https://github.com/francescobianco/websocket-json-stream)  | 0 | 0 | 0 | 1 |  |
 | 208 | [francescobianco/why](https://github.com/francescobianco/why)  | 0 | 0 | 0 | 1 |  |
@@ -273,10 +273,10 @@ This file collects all information about the traffic to our repositories.
 | 266 | [francescobianco/checkstyle](https://github.com/francescobianco/checkstyle) [⚠️](https://github.com/francescobianco/checkstyle "Problem with default branch") | 0 | 0 | 0 | 0 |  |
 | 267 | [francescobianco/cml](https://github.com/francescobianco/cml)  | 0 | 0 | 0 | 0 |  |
 | 268 | [francescobianco/complex.yafb.net](https://github.com/francescobianco/complex.yafb.net)  | 0 | 0 | 0 | 0 |  |
-| 269 | [francescobianco/cphi](https://github.com/francescobianco/cphi)  | 0 | 0 | 0 | 0 |  |
-| 270 | [francescobianco/crazy-nats](https://github.com/francescobianco/crazy-nats)  | 0 | 0 | 0 | 0 |  |
-| 271 | [francescobianco/cybersecurity-gdpr-compliance](https://github.com/francescobianco/cybersecurity-gdpr-compliance)  | 0 | 0 | 0 | 0 |  |
-| 272 | [francescobianco/ddeboer-imap](https://github.com/francescobianco/ddeboer-imap) [⚠️](https://github.com/francescobianco/ddeboer-imap "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 269 | [francescobianco/crazy-nats](https://github.com/francescobianco/crazy-nats)  | 0 | 0 | 0 | 0 |  |
+| 270 | [francescobianco/cybersecurity-gdpr-compliance](https://github.com/francescobianco/cybersecurity-gdpr-compliance)  | 0 | 0 | 0 | 0 |  |
+| 271 | [francescobianco/ddeboer-imap](https://github.com/francescobianco/ddeboer-imap) [⚠️](https://github.com/francescobianco/ddeboer-imap "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 272 | [francescobianco/deertime](https://github.com/francescobianco/deertime)  | 0 | 0 | 0 | 0 |  |
 | 273 | [francescobianco/deno](https://github.com/francescobianco/deno)  | 0 | 0 | 0 | 0 |  |
 | 274 | [francescobianco/devdb](https://github.com/francescobianco/devdb)  | 0 | 0 | 0 | 0 |  |
 | 275 | [francescobianco/devops](https://github.com/francescobianco/devops)  | 0 | 0 | 0 | 0 |  |
@@ -338,78 +338,80 @@ This file collects all information about the traffic to our repositories.
 | 331 | [francescobianco/minimal-readme](https://github.com/francescobianco/minimal-readme) [⚠️](https://github.com/francescobianco/minimal-readme "Problem with default branch") | 0 | 0 | 0 | 0 |  |
 | 332 | [francescobianco/mkdocs](https://github.com/francescobianco/mkdocs) [⚠️](https://github.com/francescobianco/mkdocs "Problem with default branch") | 0 | 0 | 0 | 0 |  |
 | 333 | [francescobianco/mopig](https://github.com/francescobianco/mopig) [⚠️](https://github.com/francescobianco/mopig "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 334 | [francescobianco/movegen64](https://github.com/francescobianco/movegen64)  | 0 | 0 | 0 | 0 |  |
-| 335 | [francescobianco/mush-debugger](https://github.com/francescobianco/mush-debugger)  | 0 | 0 | 0 | 0 |  |
-| 336 | [francescobianco/mush-embed](https://github.com/francescobianco/mush-embed)  | 0 | 0 | 0 | 0 |  |
-| 337 | [francescobianco/mush-go](https://github.com/francescobianco/mush-go)  | 0 | 0 | 0 | 0 |  |
-| 338 | [francescobianco/mush-integrity-tests](https://github.com/francescobianco/mush-integrity-tests)  | 0 | 0 | 0 | 0 |  |
-| 339 | [francescobianco/mush-targets](https://github.com/francescobianco/mush-targets)  | 0 | 0 | 0 | 0 |  |
-| 340 | [francescobianco/myddleware](https://github.com/francescobianco/myddleware) [⚠️](https://github.com/francescobianco/myddleware "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 341 | [francescobianco/mydev](https://github.com/francescobianco/mydev)  | 0 | 0 | 0 | 0 |  |
-| 342 | [francescobianco/mymongo](https://github.com/francescobianco/mymongo)  | 0 | 0 | 0 | 0 |  |
-| 343 | [francescobianco/n8n](https://github.com/francescobianco/n8n)  | 0 | 0 | 0 | 0 |  |
-| 344 | [francescobianco/nocode](https://github.com/francescobianco/nocode) [⚠️](https://github.com/francescobianco/nocode "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 345 | [francescobianco/node](https://github.com/francescobianco/node) [⚠️](https://github.com/francescobianco/node "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 346 | [francescobianco/node-login](https://github.com/francescobianco/node-login) [⚠️](https://github.com/francescobianco/node-login "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 347 | [francescobianco/notes](https://github.com/francescobianco/notes)  | 0 | 0 | 0 | 0 |  |
-| 348 | [francescobianco/npm-expansions](https://github.com/francescobianco/npm-expansions) [⚠️](https://github.com/francescobianco/npm-expansions "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 349 | [francescobianco/nterm](https://github.com/francescobianco/nterm)  | 0 | 0 | 0 | 0 |  |
-| 350 | [francescobianco/nuvolaris-olaris](https://github.com/francescobianco/nuvolaris-olaris) [⚠️](https://github.com/francescobianco/nuvolaris-olaris "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 351 | [francescobianco/obs](https://github.com/francescobianco/obs)  | 0 | 0 | 0 | 0 |  |
-| 352 | [francescobianco/ollama](https://github.com/francescobianco/ollama)  | 0 | 0 | 0 | 0 |  |
-| 353 | [francescobianco/open-source-mac-os-apps](https://github.com/francescobianco/open-source-mac-os-apps) [⚠️](https://github.com/francescobianco/open-source-mac-os-apps "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 354 | [francescobianco/openvpn-for-windows](https://github.com/francescobianco/openvpn-for-windows)  | 0 | 0 | 0 | 0 |  |
-| 355 | [francescobianco/pad](https://github.com/francescobianco/pad)  | 0 | 0 | 0 | 0 |  |
-| 356 | [francescobianco/papers](https://github.com/francescobianco/papers)  | 0 | 0 | 0 | 0 |  |
-| 357 | [francescobianco/password-generator](https://github.com/francescobianco/password-generator) [⚠️](https://github.com/francescobianco/password-generator "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 358 | [francescobianco/per-colpa-di-godel](https://github.com/francescobianco/per-colpa-di-godel)  | 0 | 0 | 0 | 0 |  |
-| 359 | [francescobianco/php-test](https://github.com/francescobianco/php-test)  | 0 | 0 | 0 | 0 |  |
-| 360 | [francescobianco/php-timer](https://github.com/francescobianco/php-timer)  | 0 | 0 | 0 | 0 |  |
-| 361 | [francescobianco/piku-bootstrap](https://github.com/francescobianco/piku-bootstrap)  | 0 | 0 | 0 | 0 |  |
-| 362 | [francescobianco/piku-demo-php](https://github.com/francescobianco/piku-demo-php)  | 0 | 0 | 0 | 0 |  |
-| 363 | [francescobianco/pocketbase](https://github.com/francescobianco/pocketbase)  | 0 | 0 | 0 | 0 |  |
-| 364 | [francescobianco/posgen](https://github.com/francescobianco/posgen)  | 0 | 0 | 0 | 0 |  |
-| 365 | [francescobianco/powertower](https://github.com/francescobianco/powertower)  | 0 | 0 | 0 | 0 |  |
-| 366 | [francescobianco/pregosql](https://github.com/francescobianco/pregosql)  | 0 | 0 | 0 | 0 |  |
-| 367 | [francescobianco/prisma-uml](https://github.com/francescobianco/prisma-uml) [⚠️](https://github.com/francescobianco/prisma-uml "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 368 | [francescobianco/proposal-object-literal-coalescing-assignment](https://github.com/francescobianco/proposal-object-literal-coalescing-assignment)  | 0 | 0 | 0 | 0 |  |
-| 369 | [francescobianco/proxy](https://github.com/francescobianco/proxy)  | 0 | 0 | 0 | 0 |  |
-| 370 | [francescobianco/pwmeter](https://github.com/francescobianco/pwmeter)  | 0 | 0 | 0 | 0 |  |
-| 371 | [francescobianco/quickies](https://github.com/francescobianco/quickies)  | 0 | 0 | 0 | 0 |  |
-| 372 | [francescobianco/rclone](https://github.com/francescobianco/rclone)  | 0 | 0 | 0 | 0 |  |
-| 373 | [francescobianco/react-jsonschema-form](https://github.com/francescobianco/react-jsonschema-form) [⚠️](https://github.com/francescobianco/react-jsonschema-form "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 374 | [francescobianco/redit](https://github.com/francescobianco/redit)  | 0 | 0 | 0 | 0 |  |
-| 375 | [francescobianco/relay0](https://github.com/francescobianco/relay0)  | 0 | 0 | 0 | 0 |  |
-| 376 | [francescobianco/repo-template](https://github.com/francescobianco/repo-template)  | 0 | 0 | 0 | 0 |  |
-| 377 | [francescobianco/repology-stack](https://github.com/francescobianco/repology-stack)  | 0 | 0 | 0 | 0 |  |
-| 378 | [francescobianco/rodart.it](https://github.com/francescobianco/rodart.it)  | 0 | 0 | 0 | 0 |  |
-| 379 | [francescobianco/rsync](https://github.com/francescobianco/rsync)  | 0 | 0 | 0 | 0 |  |
-| 380 | [francescobianco/rust](https://github.com/francescobianco/rust) [⚠️](https://github.com/francescobianco/rust "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 381 | [francescobianco/salt](https://github.com/francescobianco/salt)  | 0 | 0 | 0 | 0 |  |
-| 382 | [francescobianco/scrum](https://github.com/francescobianco/scrum) [⚠️](https://github.com/francescobianco/scrum "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 383 | [francescobianco/secret](https://github.com/francescobianco/secret)  | 0 | 0 | 0 | 0 |  |
-| 384 | [francescobianco/shell-programming-standards](https://github.com/francescobianco/shell-programming-standards)  | 0 | 0 | 0 | 0 |  |
-| 385 | [francescobianco/size-limit](https://github.com/francescobianco/size-limit) [⚠️](https://github.com/francescobianco/size-limit "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 386 | [francescobianco/smith.sh](https://github.com/francescobianco/smith.sh)  | 0 | 0 | 0 | 0 |  |
-| 387 | [francescobianco/springboard](https://github.com/francescobianco/springboard)  | 0 | 0 | 0 | 0 |  |
-| 388 | [francescobianco/ssh.yafb.net](https://github.com/francescobianco/ssh.yafb.net)  | 0 | 0 | 0 | 0 |  |
-| 389 | [francescobianco/suitecrm-gdpr-plugin](https://github.com/francescobianco/suitecrm-gdpr-plugin) [⚠️](https://github.com/francescobianco/suitecrm-gdpr-plugin "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 390 | [francescobianco/talks](https://github.com/francescobianco/talks)  | 0 | 0 | 0 | 0 |  |
-| 391 | [francescobianco/term-analysis-manifesto](https://github.com/francescobianco/term-analysis-manifesto)  | 0 | 0 | 0 | 0 |  |
-| 392 | [francescobianco/the-art-of-command-line](https://github.com/francescobianco/the-art-of-command-line) [⚠️](https://github.com/francescobianco/the-art-of-command-line "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 393 | [francescobianco/tolerant-php-parser](https://github.com/francescobianco/tolerant-php-parser)  | 0 | 0 | 0 | 0 |  |
-| 394 | [francescobianco/traefik](https://github.com/francescobianco/traefik)  | 0 | 0 | 0 | 0 |  |
-| 395 | [francescobianco/up-for-grabs.net](https://github.com/francescobianco/up-for-grabs.net) [⚠️](https://github.com/francescobianco/up-for-grabs.net "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 396 | [francescobianco/volafacile](https://github.com/francescobianco/volafacile)  | 0 | 0 | 0 | 0 |  |
-| 397 | [francescobianco/volafacile.info](https://github.com/francescobianco/volafacile.info)  | 0 | 0 | 0 | 0 |  |
-| 398 | [francescobianco/volta-uninstall](https://github.com/francescobianco/volta-uninstall)  | 0 | 0 | 0 | 0 |  |
-| 399 | [francescobianco/wbm](https://github.com/francescobianco/wbm)  | 0 | 0 | 0 | 0 |  |
-| 400 | [francescobianco/webinar.yafb.net](https://github.com/francescobianco/webinar.yafb.net)  | 0 | 0 | 0 | 0 |  |
-| 401 | [francescobianco/webrequest](https://github.com/francescobianco/webrequest)  | 0 | 0 | 0 | 0 |  |
-| 402 | [francescobianco/winget-pkgs](https://github.com/francescobianco/winget-pkgs) [⚠️](https://github.com/francescobianco/winget-pkgs "Problem with default branch") | 0 | 0 | 0 | 0 |  |
-| 403 | [francescobianco/wrish](https://github.com/francescobianco/wrish)  | 0 | 0 | 0 | 0 |  |
-| 404 | [francescobianco/xgit](https://github.com/francescobianco/xgit)  | 0 | 0 | 0 | 0 |  |
-| 405 | [francescobianco/zub.zig](https://github.com/francescobianco/zub.zig)  | 0 | 0 | 0 | 0 |  |
+| 334 | [francescobianco/morseos](https://github.com/francescobianco/morseos)  | 0 | 0 | 0 | 0 |  |
+| 335 | [francescobianco/movegen64](https://github.com/francescobianco/movegen64)  | 0 | 0 | 0 | 0 |  |
+| 336 | [francescobianco/mush-debugger](https://github.com/francescobianco/mush-debugger)  | 0 | 0 | 0 | 0 |  |
+| 337 | [francescobianco/mush-embed](https://github.com/francescobianco/mush-embed)  | 0 | 0 | 0 | 0 |  |
+| 338 | [francescobianco/mush-go](https://github.com/francescobianco/mush-go)  | 0 | 0 | 0 | 0 |  |
+| 339 | [francescobianco/mush-integrity-tests](https://github.com/francescobianco/mush-integrity-tests)  | 0 | 0 | 0 | 0 |  |
+| 340 | [francescobianco/mush-targets](https://github.com/francescobianco/mush-targets)  | 0 | 0 | 0 | 0 |  |
+| 341 | [francescobianco/myddleware](https://github.com/francescobianco/myddleware) [⚠️](https://github.com/francescobianco/myddleware "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 342 | [francescobianco/mydev](https://github.com/francescobianco/mydev)  | 0 | 0 | 0 | 0 |  |
+| 343 | [francescobianco/mymongo](https://github.com/francescobianco/mymongo)  | 0 | 0 | 0 | 0 |  |
+| 344 | [francescobianco/n8n](https://github.com/francescobianco/n8n)  | 0 | 0 | 0 | 0 |  |
+| 345 | [francescobianco/nocode](https://github.com/francescobianco/nocode) [⚠️](https://github.com/francescobianco/nocode "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 346 | [francescobianco/node](https://github.com/francescobianco/node) [⚠️](https://github.com/francescobianco/node "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 347 | [francescobianco/node-login](https://github.com/francescobianco/node-login) [⚠️](https://github.com/francescobianco/node-login "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 348 | [francescobianco/notes](https://github.com/francescobianco/notes)  | 0 | 0 | 0 | 0 |  |
+| 349 | [francescobianco/npm-expansions](https://github.com/francescobianco/npm-expansions) [⚠️](https://github.com/francescobianco/npm-expansions "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 350 | [francescobianco/nterm](https://github.com/francescobianco/nterm)  | 0 | 0 | 0 | 0 |  |
+| 351 | [francescobianco/nuvolaris-olaris](https://github.com/francescobianco/nuvolaris-olaris) [⚠️](https://github.com/francescobianco/nuvolaris-olaris "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 352 | [francescobianco/obs](https://github.com/francescobianco/obs)  | 0 | 0 | 0 | 0 |  |
+| 353 | [francescobianco/ollama](https://github.com/francescobianco/ollama)  | 0 | 0 | 0 | 0 |  |
+| 354 | [francescobianco/open-source-mac-os-apps](https://github.com/francescobianco/open-source-mac-os-apps) [⚠️](https://github.com/francescobianco/open-source-mac-os-apps "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 355 | [francescobianco/openvpn-for-windows](https://github.com/francescobianco/openvpn-for-windows)  | 0 | 0 | 0 | 0 |  |
+| 356 | [francescobianco/pad](https://github.com/francescobianco/pad)  | 0 | 0 | 0 | 0 |  |
+| 357 | [francescobianco/papers](https://github.com/francescobianco/papers)  | 0 | 0 | 0 | 0 |  |
+| 358 | [francescobianco/password-generator](https://github.com/francescobianco/password-generator) [⚠️](https://github.com/francescobianco/password-generator "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 359 | [francescobianco/per-colpa-di-godel](https://github.com/francescobianco/per-colpa-di-godel)  | 0 | 0 | 0 | 0 |  |
+| 360 | [francescobianco/php-test](https://github.com/francescobianco/php-test)  | 0 | 0 | 0 | 0 |  |
+| 361 | [francescobianco/php-timer](https://github.com/francescobianco/php-timer)  | 0 | 0 | 0 | 0 |  |
+| 362 | [francescobianco/piku-bootstrap](https://github.com/francescobianco/piku-bootstrap)  | 0 | 0 | 0 | 0 |  |
+| 363 | [francescobianco/piku-demo-php](https://github.com/francescobianco/piku-demo-php)  | 0 | 0 | 0 | 0 |  |
+| 364 | [francescobianco/pocketbase](https://github.com/francescobianco/pocketbase)  | 0 | 0 | 0 | 0 |  |
+| 365 | [francescobianco/posgen](https://github.com/francescobianco/posgen)  | 0 | 0 | 0 | 0 |  |
+| 366 | [francescobianco/powertower](https://github.com/francescobianco/powertower)  | 0 | 0 | 0 | 0 |  |
+| 367 | [francescobianco/pregosql](https://github.com/francescobianco/pregosql)  | 0 | 0 | 0 | 0 |  |
+| 368 | [francescobianco/prisma-uml](https://github.com/francescobianco/prisma-uml) [⚠️](https://github.com/francescobianco/prisma-uml "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 369 | [francescobianco/proposal-object-literal-coalescing-assignment](https://github.com/francescobianco/proposal-object-literal-coalescing-assignment)  | 0 | 0 | 0 | 0 |  |
+| 370 | [francescobianco/proto-app](https://github.com/francescobianco/proto-app) [⚠️](https://github.com/francescobianco/proto-app "Problem with default branch") | 0 | 0 | 0 |  |  |
+| 371 | [francescobianco/proxy](https://github.com/francescobianco/proxy)  | 0 | 0 | 0 | 0 |  |
+| 372 | [francescobianco/pwmeter](https://github.com/francescobianco/pwmeter)  | 0 | 0 | 0 | 0 |  |
+| 373 | [francescobianco/quickies](https://github.com/francescobianco/quickies)  | 0 | 0 | 0 | 0 |  |
+| 374 | [francescobianco/rclone](https://github.com/francescobianco/rclone)  | 0 | 0 | 0 | 0 |  |
+| 375 | [francescobianco/react-jsonschema-form](https://github.com/francescobianco/react-jsonschema-form) [⚠️](https://github.com/francescobianco/react-jsonschema-form "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 376 | [francescobianco/redit](https://github.com/francescobianco/redit)  | 0 | 0 | 0 | 0 |  |
+| 377 | [francescobianco/relay0](https://github.com/francescobianco/relay0)  | 0 | 0 | 0 | 0 |  |
+| 378 | [francescobianco/repo-template](https://github.com/francescobianco/repo-template)  | 0 | 0 | 0 | 0 |  |
+| 379 | [francescobianco/repology-stack](https://github.com/francescobianco/repology-stack)  | 0 | 0 | 0 | 0 |  |
+| 380 | [francescobianco/rodart.it](https://github.com/francescobianco/rodart.it)  | 0 | 0 | 0 | 0 |  |
+| 381 | [francescobianco/rsync](https://github.com/francescobianco/rsync)  | 0 | 0 | 0 | 0 |  |
+| 382 | [francescobianco/rust](https://github.com/francescobianco/rust) [⚠️](https://github.com/francescobianco/rust "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 383 | [francescobianco/salt](https://github.com/francescobianco/salt)  | 0 | 0 | 0 | 0 |  |
+| 384 | [francescobianco/scrum](https://github.com/francescobianco/scrum) [⚠️](https://github.com/francescobianco/scrum "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 385 | [francescobianco/secret](https://github.com/francescobianco/secret)  | 0 | 0 | 0 | 0 |  |
+| 386 | [francescobianco/shell-programming-standards](https://github.com/francescobianco/shell-programming-standards)  | 0 | 0 | 0 | 0 |  |
+| 387 | [francescobianco/size-limit](https://github.com/francescobianco/size-limit) [⚠️](https://github.com/francescobianco/size-limit "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 388 | [francescobianco/smith.sh](https://github.com/francescobianco/smith.sh)  | 0 | 0 | 0 | 0 |  |
+| 389 | [francescobianco/springboard](https://github.com/francescobianco/springboard)  | 0 | 0 | 0 | 0 |  |
+| 390 | [francescobianco/ssh.yafb.net](https://github.com/francescobianco/ssh.yafb.net)  | 0 | 0 | 0 | 0 |  |
+| 391 | [francescobianco/suitecrm-gdpr-plugin](https://github.com/francescobianco/suitecrm-gdpr-plugin) [⚠️](https://github.com/francescobianco/suitecrm-gdpr-plugin "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 392 | [francescobianco/talks](https://github.com/francescobianco/talks)  | 0 | 0 | 0 | 0 |  |
+| 393 | [francescobianco/term-analysis-manifesto](https://github.com/francescobianco/term-analysis-manifesto)  | 0 | 0 | 0 | 0 |  |
+| 394 | [francescobianco/the-art-of-command-line](https://github.com/francescobianco/the-art-of-command-line) [⚠️](https://github.com/francescobianco/the-art-of-command-line "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 395 | [francescobianco/tolerant-php-parser](https://github.com/francescobianco/tolerant-php-parser)  | 0 | 0 | 0 | 0 |  |
+| 396 | [francescobianco/traefik](https://github.com/francescobianco/traefik)  | 0 | 0 | 0 | 0 |  |
+| 397 | [francescobianco/up-for-grabs.net](https://github.com/francescobianco/up-for-grabs.net) [⚠️](https://github.com/francescobianco/up-for-grabs.net "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 398 | [francescobianco/volafacile](https://github.com/francescobianco/volafacile)  | 0 | 0 | 0 | 0 |  |
+| 399 | [francescobianco/volafacile.info](https://github.com/francescobianco/volafacile.info)  | 0 | 0 | 0 | 0 |  |
+| 400 | [francescobianco/volta-uninstall](https://github.com/francescobianco/volta-uninstall)  | 0 | 0 | 0 | 0 |  |
+| 401 | [francescobianco/wbm](https://github.com/francescobianco/wbm)  | 0 | 0 | 0 | 0 |  |
+| 402 | [francescobianco/webinar.yafb.net](https://github.com/francescobianco/webinar.yafb.net)  | 0 | 0 | 0 | 0 |  |
+| 403 | [francescobianco/webrequest](https://github.com/francescobianco/webrequest)  | 0 | 0 | 0 | 0 |  |
+| 404 | [francescobianco/winget-pkgs](https://github.com/francescobianco/winget-pkgs) [⚠️](https://github.com/francescobianco/winget-pkgs "Problem with default branch") | 0 | 0 | 0 | 0 |  |
+| 405 | [francescobianco/wrish](https://github.com/francescobianco/wrish)  | 0 | 0 | 0 | 0 |  |
+| 406 | [francescobianco/xgit](https://github.com/francescobianco/xgit)  | 0 | 0 | 0 | 0 |  |
+| 407 | [francescobianco/zub.zig](https://github.com/francescobianco/zub.zig)  | 0 | 0 | 0 | 0 |  |
 
 ## License
 The MIT License (MIT). Please see [License File](LICENSE) for more information.
